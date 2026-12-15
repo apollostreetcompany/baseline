@@ -2204,6 +2204,7 @@ function layout(env: Env, meta: PageMeta, body: string): string {
     data-website-id="dfid_PYprhfTkwwQKhkzRUhVtO"
     data-domain="trackbaseline.com"
     src="https://datafa.st/js/script.js"></script>
+  <script defer src="/assets/ga4-clarity.js"></script>
 </head>
 <body>
   <header class="nav">
